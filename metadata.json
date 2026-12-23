@@ -1,0 +1,6 @@
+{
+  "name": "The Royal Plate",
+  "description": "Royal heritage fine dining featuring slow-cooked dum cuisine, seasonal tasting menus, online ordering, and private table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
